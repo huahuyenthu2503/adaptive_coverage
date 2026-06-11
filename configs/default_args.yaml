@@ -1,0 +1,497 @@
+environment:
+  env1:
+    area_width: 30
+    area_height: 15
+    first_agent_pos: [3, 2]
+    obstacles: []
+    vertices:
+      - [0, 0]
+      - [30, 0]
+      - [30, 15]
+      - [0, 15]
+
+  env2:
+    area_width: 40
+    area_height: 20
+    first_agent_pos: [5, 5]
+    obstacles: []
+    vertices:
+      - [5, 0]
+      - [35, 0]
+      - [40, 10]
+      - [35, 20]
+      - [5, 20]
+      - [0, 10]
+  
+  env3:
+    area_width: 40
+    area_height: 20
+    first_agent_pos: [7, 2]
+    obstacles: []
+    vertices:
+      - [0, 0]
+      - [40, 0]
+      - [37, 12]
+      - [27, 17]
+      - [20, 20]
+      - [8, 20]
+      - [4, 14]
+
+  env4:
+    area_width: 35
+    area_height: 15
+    first_agent_pos: [3, 2]
+    obstacles: 
+      - [9, 4, 5, 4] 
+      - [8, 10, 2, 3]
+      - [14, 8, 4, 4]
+    vertices:
+      - [0, 0]
+      - [35, 0]
+      - [35, 15]
+      - [0, 15]
+
+  env5:
+    area_width: 35
+    area_height: 15
+    first_agent_pos: [3, 2]
+    obstacles: 
+      - [9, 4, 5, 4]
+      - [8, 10, 2, 3] 
+      - [15, 8, 5, 3]
+      - [30, 7, 4, 5]
+    vertices:
+      - [0, 0]
+      - [35, 0]
+      - [35, 15]
+      - [0, 15]
+
+  env6:
+    area_width: 40
+    area_height: 20
+    first_agent_pos: [2, 9.5]
+    obstacles:
+      - [8, 7, 6, 1]
+      - [8, 0, 1, 7]
+      - [20, 7, 7, 1]
+      - [22, 0, 1, 7]
+      - [33, 7, 10, 1]
+      - [8, 11, 5, 1]
+      - [8, 11, 1, 9]
+      - [18, 11, 12, 1]
+      - [25, 11, 1, 9]
+      - [35, 11, 5, 1]
+    vertices:
+      - [0, 0]
+      - [40, 0]
+      - [40, 20]
+      - [0, 20]
+
+
+  env7:
+    area_width: 40
+    area_height: 20
+    first_agent_pos: [10, 5]
+    obstacles:
+      # - [8, 7, 6, 1]
+      # - [8, 0, 1, 7]
+      # - [20, 7, 7, 1]
+      # - [22, 0, 1, 7]
+      # - [33, 7, 10, 1]
+      # - [8, 11, 5, 1]
+      # - [8, 11, 1, 9]
+      # - [18, 11, 12, 1]
+      # - [25, 11, 1, 9]
+      # - [35, 11, 5, 1]
+
+        # Hai vật cản phía trên
+      - [7, 15, 5, 3]
+      - [17, 15, 5, 3]
+
+      # Cụm vật cản bên trái - giữa
+      - [4, 9, 13, 3]
+      - [17, 6, 4, 6]
+      - [17, 3, 4, 3]
+
+      # Cụm vật cản bên phải
+      - [30, 12, 5, 3]
+      
+      - [30, 3, 5, 3]
+
+    vertices:
+      - [0, 0]
+      - [40, 0]
+      - [40, 20]
+      - [0, 20]
+
+  env8:
+    area_width: 40
+    area_height: 20
+    first_agent_pos: [3, 3]
+    obstacles:
+      # Canh trai dung
+      - [5, 3, 1, 14]
+
+      # Canh tren ben trai
+      - [5, 16, 10, 1]
+
+      # Doan dung xuong o giua
+      - [14, 10, 1, 7]
+
+      # Doan ngang o giua
+      - [14, 10, 4, 1]
+      - [22, 10, 4, 1]
+
+      # Doan dung len ben phai
+      - [25, 10, 1, 7]
+
+      # Doan ngang tren ben phai
+      - [25, 16, 8, 1]
+
+      # Canh phai dung xuong
+      - [32, 3, 1, 14]
+
+      # Canh duoi ngan ben trai
+      - [5, 3, 12, 1]
+      - [23, 3, 9, 1]
+      - [17, 3, 1, 4]
+      - [22, 3, 1, 4]
+
+    vertices:
+      - [0, 0]
+      - [40, 0]
+      - [40, 20]
+      - [0, 20]
+
+  env9:
+    area_width: 40
+    area_height: 20
+    first_agent_pos: [3, 3]
+
+    obstacles:
+      - [7, 3, 2, 14]
+      - [7, 3, 8, 2]
+      - [7, 15, 8, 2]
+      - [18, 0, 2, 8]
+      - [18, 12, 2, 8]
+      - [24, 6, 8, 2]
+      - [24, 12, 8, 2]
+      - [34, 4, 2, 12]
+
+    vertices:
+      - [0, 0]
+      - [40, 0]
+      - [40, 20]
+      - [0, 20]
+
+  env10:
+    area_width: 40
+    area_height: 20
+    first_agent_pos: [5, 8]
+
+    obstacles:
+      - [6, 4, 8, 2]
+      - [6, 10, 8, 2]
+      - [6, 16, 8, 2]
+      - [16, 0, 2, 7]
+      - [16, 10, 2, 10]
+      - [22, 3, 10, 2]
+      - [22, 8, 10, 2]
+      - [22, 13, 10, 2]
+      - [34, 5, 2, 10]
+
+    vertices:
+      - [0, 0]
+      - [40, 0]
+      - [40, 20]
+      - [0, 20]
+
+  # env11:
+  #   area_width: 40
+  #   area_height: 20
+  #   first_agent_pos: [35, 9]
+
+  #   obstacles:
+  #     - [5, 5, 2, 10]
+  #     - [5, 5, 10, 2]
+  #     - [13, 5, 2, 8]
+  #     - [18, 2, 2, 12]
+  #     - [18, 12, 9, 2]
+  #     - [25, 6, 2, 8]
+  #     - [30, 3, 2, 14]
+  #     - [30, 3, 7, 2]
+  #     - [30, 15, 7, 2]
+
+  #   vertices:
+  #     - [0, 0]
+  #     - [40, 0]
+  #     - [40, 20]
+  #     - [0, 20]
+
+  # env12:
+  #   area_width: 40
+  #   area_height: 20
+  #   first_agent_pos: [3, 3]
+
+  #   obstacles:
+  #     - [4, 8, 2, 4]
+  #     - [9, 0, 2, 7]
+  #     - [9, 11, 2, 9]
+  #     - [19, 4, 2, 12]
+  #     - [19, 4, 8, 2]
+  #     - [19, 14, 8, 2]
+  #     - [32, 7, 2, 6]
+
+  #   vertices:
+  #     - [0, 0]
+  #     - [40, 0]
+  #     - [40, 20]
+  #     - [0, 20]
+
+
+  env11:
+    area_width: 40
+    area_height: 20
+    first_agent_pos: [6, 4]
+
+    obstacles:
+      - [4, 16, 2, 3]
+      - [10, 19, 5, 1]
+      - [14, 17, 2, 2]
+      - [23, 18, 2, 2]
+      - [34, 15, 2, 4]
+
+      - [9, 14, 3, 2]
+      - [27, 13, 2, 3]
+      - [19, 13, 2, 2]
+
+      - [1, 8, 5, 4]
+      - [8, 8, 3, 3]
+      - [15, 10, 2, 5]
+      - [21, 8, 3, 3]
+      - [30, 10, 4, 2]
+
+      - [15, 5, 4, 2]
+      - [34, 5, 3, 3]
+
+      - [10, 4, 3, 2]
+      - [22, 3, 2, 2]
+      - [28, 4, 5, 1]
+
+      - [1, 3, 3, 3]
+      - [20, 1, 2, 2]
+      - [26, 0, 3, 3]
+
+      - [3, 0, 5, 1]
+
+    vertices:
+      - [0, 0]
+      - [40, 0]
+      - [40, 20]
+      - [0, 20]
+
+
+  env12:
+    area_width: 40
+    area_height: 20
+    first_agent_pos: [3, 10]
+
+    obstacles:
+      - [8, 0, 2, 8]
+      - [8, 12, 2, 8]
+      - [16, 3, 2, 14]
+      - [24, 0, 2, 7]
+      - [24, 13, 2, 7]
+      - [32, 6, 2, 8]
+
+    vertices:
+      - [0, 0]
+      - [40, 0]
+      - [40, 20]
+      - [0, 20]
+
+  
+
+  env13:
+    area_width: 40
+    area_height: 20
+    first_agent_pos: [16, 15]
+
+    obstacles:
+      # Cum tren trai
+      - [3, 17, 2, 2]
+      - [6, 16, 4, 1]
+
+      # Cum tren giua
+      - [14, 18, 8, 1]
+      - [19, 16, 4, 2]
+      - [22, 17, 1, 1]
+
+      # Cum tren phai
+      - [30, 17, 6, 2]
+      - [35, 14, 2, 4]
+
+      # Chu L ben trai
+      - [3, 7, 2, 5]
+      - [4, 10, 9, 2]
+      - [12, 9, 2, 4]
+
+      # Cum giua duoi dang chu T
+      - [9, 5, 9, 2]
+      - [12, 3, 3, 5]
+
+      # Vat can ngang duoi trai
+      - [7, 1, 7, 1]
+
+      # Vat can dung giua
+      - [20, 9, 2, 5]
+
+      # Vat can duoi giua
+      - [18, 1, 3, 3]
+
+      # Cum chu C ben phai
+      - [26, 7, 2, 7]
+      - [26, 12, 5, 2]
+      - [26, 7, 5, 2]
+
+      # Vat can duoi phai nho
+      - [25, 1, 3, 2]
+
+      # Cum chu L duoi phai
+      - [29, 4, 7, 1]
+      - [34, 5, 2, 3]
+
+    vertices:
+      - [0, 0]
+      - [40, 0]
+      - [40, 20]
+      - [0, 20]
+
+
+  env14:
+    area_width: 40
+    area_height: 20
+    first_agent_pos: [7, 10]
+
+    obstacles:
+      # Chia thanh 8 phong, kich thuoc khong deu
+      # Cot phong co bien tai x = 9, x = 18, x = 30
+      # Hang phong chia tai y = 10
+
+      # Tuong doc x = 9
+      # Cua rong 3 o o duoi, rong 4 o o tren
+      - [3, 13, 24, 1]
+      - [10, 3, 1, 14]
+      - [3, 5, 7, 1]
+      - [31, 3, 1, 14]
+      - [32, 13, 4, 1]
+      - [15, 5, 21, 1]
+      - [18, 1, 2, 2]
+      - [18, 9, 2, 2]
+      - [18, 16, 2, 2]
+
+     
+
+    vertices:
+      - [0, 0]
+      - [40, 0]
+      - [40, 20]
+      - [0, 20]
+
+
+  env15:
+    area_width: 40
+    area_height: 20
+    first_agent_pos: [36, 4]
+
+    obstacles:
+      # Copy vat can ben trong, da gian theo chieu doc cho hop moi truong 40x20
+
+      # Cum tren trai
+      
+      - [14, 17, 2, 2]
+
+      # Cum tren giua trai
+
+      - [4, 15, 5, 2]
+      - [14, 15, 11, 2]
+
+      # Cum giua tren
+ 
+      - [8, 13, 1, 2]
+      - [14, 13, 2, 2]
+      - [33, 12, 1, 8]
+
+      # Cum giua
+   
+      - [8, 11, 4, 2]
+      - [18, 11, 7, 2]
+      - [30, 11, 4, 1]
+
+      # Cum giua duoi
+
+      - [10, 9, 2, 2]
+      - [16, 9, 3, 2]
+      - [23, 9, 2, 2]
+
+      # Cum duoi giua
+ 
+      - [10, 7, 2, 2]
+      - [18, 7, 1, 2]
+      - [23, 7, 2, 2]
+      - [31, 7, 1, 2]
+
+      # Cum duoi
+      - [9, 5, 7, 2]
+    
+      - [31, 5, 1, 2]
+
+      # Cum duoi cung
+      - [2, 3, 2, 9]
+      - [20, 0, 1, 4]
+      - [31, 0, 1, 5]
+
+    vertices:
+      - [0, 0]
+      - [40, 0]
+      - [40, 20]
+      - [0, 20]
+
+  
+
+
+simulation:
+  scale: 5
+  screen_size: [1600, 912]
+  linewidth: 1
+  total_time: 3000
+  timestep: 1
+  show_sensing_range: true
+  show_goal: false
+  show_connections: false
+  show_trajectories: false
+  save_video: true
+
+experiments:
+  res_dir: "results"
+
+agents:
+  controller: "voronoi"
+  original_method: true
+  num_agents: 40
+  agent_size: 0.2
+  v_max: 0.07
+  tolerance: 0.1
+  sensing_range: 5.0
+  communication_range: 2.5
+  critical_ratio: 0.75
+  avoidance_range: 0.05
+  rho: 1.0
+  pso_num_iterations: 100
+  pso_num_particles: 50
+  pso_weights: [1, 1, 1]
+  path_planner:
+    kg: 5
+    ko: 0.001
+    kc: 0.0
+    beta_c: 1
